@@ -8,9 +8,8 @@ desplegándolas en la nube con prácticas DevOps.
 ---
 
 ### 🛠️ Tech Stack
-
-**Frontend:** HTML, CSS, JavaScript, React  
-**Backend:** Node.js, Python (FastAPI), PostgreSQL 
+ 
+**FullStack:** HTML, CSS, JavaScript, React, Node.js, Python (FastAPI), PostgreSQL 
 **DevOps:** Docker, Kubernetes, GitHub Actions, Jenkins, Nginx  
 **Cloud:** AWS (EC2, S3, Lambda, ECS, RDS, CloudFormation, Terraform/OpenTofu)
 
