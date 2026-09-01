@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hola, soy Deiber Lucena
 
-<!--
-**super490/super490** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**FullStack Developer | DevOps Engineer | AWS Cloud Practitioner**
 
-Here are some ideas to get you started:
+Soy desarrollador construyendo aplicaciones end-to-end y 
+desplegándolas en la nube con prácticas DevOps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+
+**Frontend:** HTML, CSS, JavaScript, React  
+**Backend:** Node.js, Python (FastAPI), PostgreSQL 
+**DevOps:** Docker, Kubernetes, GitHub Actions, Jenkins, Nginx  
+**Cloud:** AWS (EC2, S3, Lambda, ECS, RDS, CloudFormation, Terraform/OpenTofu)
+
+---
+
+### 📌 Proyectos Destacados
+
+| Proyecto | Descripción | Tech |
+|----------|-------------|------|
+| [nombre-app-fullstack] | App desplegada en AWS con CI/CD | React, Node, Docker, ECS |
+| [infra-terraform-aws] | Infraestructura como código para VPC + ECS | Terraform, AWS |
+| [api-microservicios] | API con tests, linting y pipeline GitHub Actions | Python, Docker |
+
+---
+
+### 📫 Contacto
+- 💼 [LinkedIn](https://linkedin.com/in/tuusuario)
+- 📧 deiber601@gmail.com
+- 🌐 [tuportafolio.com](https://tuportafolio.com)
