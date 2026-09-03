@@ -1,6 +1,6 @@
 # 👋 Hola, soy Deiber Lucena
 
-**FullStack Developer | DevOps Engineer | AWS Cloud Practitioner**
+** DevOps Engineer | AWS Cloud Practitioner**
 
 Soy desarrollador construyendo aplicaciones end-to-end y 
 desplegándolas en la nube con prácticas DevOps.
@@ -9,7 +9,6 @@ desplegándolas en la nube con prácticas DevOps.
 
 ### 🛠️ Tech Stack
  
-**FullStack:** HTML, CSS, JavaScript, React, Node.js, Python (FastAPI), PostgreSQL 
 **DevOps:** Docker, Kubernetes, GitHub Actions, Jenkins, Nginx  
 **Cloud:** AWS (EC2, S3, Lambda, ECS, RDS, CloudFormation, Terraform/OpenTofu)
 
